@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site/painel
           cp -r site/. _site/
-          cp web/index.html web/painel.js web/manifest.webmanifest web/icone-192.png web/icone-512.png _site/painel/
+          cp web/index.html web/painel.js web/manifest.webmanifest web/icone-*.png _site/painel/
           cp web/config.publico.js _site/painel/config.js
       - uses: actions/upload-pages-artifact@v3
         with:
